@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>happy birthday</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #fbd3e9, #c9d6ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: georgia, serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.95);
+      width: 340px;
+      padding: 30px;
+      border-radius: 30px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+      animation: fadeUp 1.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+
+    h1 {
+      margin: 10px 0 5px;
+      font-size: 22px;
+      color: #c08497;
+    }
+
+    .date {
+      font-style: italic;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 1.9;
+      color: #444;
+      text-align: left;
+      animation: fadeText 2.5s ease;
+    }
+
+    @keyframes fadeText {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .from {
+      margin-top: 20px;
+      font-style: italic;
+      color: #a76b82;
+      font-size: 13px;
+      text-align: right;
+    }
+
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 14px;
+      color: #ff9eb5;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- ganti nama file foto sesuai punyamu -->
+    <img src="c:\Users\dell\Downloads\WhatsApp Image 2026-01-05 at 17.17.40.jpeg">
+
+    <h1>happy birthday agnia</h1>
+    <p class="date">6 januari 2026</p>
+
+    <div class="message">
+      hari ini bukan sekadar tentang bertambahnya usia,  
+      tapi tentang satu jiwa baik yang dunia izinkan untuk tumbuh
+      dengan caranya sendiri.
+      <br><br>
+      mungkin kamu tidak selalu sadar,
+      tapi kehadiranmu adalah hal kecil yang sering membuat hari orang lain
+      terasa lebih ringan.
+      caramu tertawa, caramu diam, bahkan caramu lelah,
+      semuanya punya tempat yang hangat di hati orang-orang yang mencintaimu.
+      <br><br>
+      semoga di usia baru ini,
+      langkahmu selalu menemukan arah meski pelan,
+      hatimu tetap lembut meski dunia kadang tidak,
+      dan kamu tidak pernah lupa bahwa kamu pantas dicintai,
+      tanpa harus menjadi siapa-siapa selain dirimu sendiri.
+      <br><br>
+      jika suatu hari kamu merasa sendirian,
+      ingatlah bahwa ada doa yang selalu menyebut namamu,
+      bahkan ketika kamu tidak memintanya.
+      dan ada seseorang yang diam-diam bangga
+      atas setiap proses kecil yang kamu jalani.
+      <br><br>
+      selamat bertumbuh,
+      selamat menjadi versi dirimu yang baru,
+      dan terima kasih sudah lahir ke dunia ini.
+    </div>
+
+    <div class="from">
+      — dari kakakmu  
+      yang akan selalu ada
+    </div>
+  </div>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "♡";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+</body>
+</html>
